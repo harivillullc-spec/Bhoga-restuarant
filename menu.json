@@ -1,0 +1,173 @@
+{
+  "source": "https://order.toasttab.com/online/bhoga-indian-restaurant",
+  "checked": "2026-12-23",
+  "broadcast": [
+    {
+      "tab": "Launch day",
+      "title": "Launch day offer. Any biryani $9.99.",
+      "text": "Chicken, paneer, gongura, avakai and more.",
+      "link": "Order online",
+      "href": "https://order.toasttab.com/online/bhoga-indian-restaurant",
+      "photo": "wide-pan",
+      "at": "50% 45%"
+    },
+    {
+      "tab": "Andhra",
+      "title": "Andhra biryanis.",
+      "text": "Made with gongura, avakai or ulavacharu.",
+      "link": "See biryanis",
+      "href": "#menu",
+      "photo": "wide-clay",
+      "at": "50% 68%"
+    },
+    {
+      "tab": "Veg",
+      "title": "Veg biryanis.",
+      "text": "Paneer, gongura, avakai, bajji and more.",
+      "link": "See veg biryanis",
+      "href": "#veg",
+      "photo": "wide-paneer",
+      "at": "50% 48%"
+    },
+    {
+      "tab": "Visit",
+      "title": "Open for lunch and dinner.",
+      "text": "Tuesday to Sunday. 5400 Sunol Blvd, Pleasanton.",
+      "link": "Hours and directions",
+      "href": "#visit",
+      "photo": "wide-dum",
+      "at": "50% 55%"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Starters",
+      "items": []
+    },
+    {
+      "name": "Biryanis",
+      "items": [
+        {
+          "name": "Chicken Dum",
+          "price": 9.99,
+          "toast": "item-chicken-dum-biryani_ceeb264f-2fc3-42ba-a4d6-11129bc9099a",
+          "photo": "chicken-dum",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Vijayawada Boneless Chicken",
+          "price": 9.99,
+          "toast": "item-vijayawada-boneless-chicken-biryani_96a05fa2-0524-404a-a146-5041dbce746c",
+          "photo": "vijayawada-boneless",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Mughlai Chicken",
+          "price": 9.99,
+          "toast": "item-mughlai-chicken-biryani_95184b03-9ea3-4970-a941-704d31918442",
+          "photo": "mughlai-chicken",
+          "at": "50% 42%",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Bhoga Special Fry Piece",
+          "price": 9.99,
+          "toast": "item-bhoga-spl-fry-piece-biyani_fd62bc58-c3d4-4e89-90a9-25dd538215f3",
+          "photo": "fry-piece",
+          "at": "62% 50%",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Avakai Chicken",
+          "price": 9.99,
+          "toast": "item-avakai-chicken-biryani_8f93360f-a874-413a-92e7-d10b5a4bbefa",
+          "photo": "avakai-chicken",
+          "at": "40% 50%",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Gongura Chicken",
+          "price": 9.99,
+          "toast": "item-gongura-chicken-biryani_2dcf37a9-eef0-46b5-bc49-dd1a17f93ae6",
+          "photo": "gongura-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Ulavacharu Chicken",
+          "price": 9.99,
+          "toast": "item-ulavacharu-chicken-biryani_d61f5763-ddd1-4bbe-9407-83957f2df5ab",
+          "photo": "ulavacharu-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Veg Dum",
+          "price": 9.99,
+          "toast": "item-veg-dum-biryani_32326705-90e0-47f0-89d0-36d76f3146da",
+          "photo": "veg-dum",
+          "diet": "veg"
+        },
+        {
+          "name": "Paneer",
+          "price": 9.99,
+          "toast": "item-paneer-biryani_ac368d6c-5dbb-4f64-a4d0-c342dd66e643",
+          "photo": "paneer",
+          "diet": "veg"
+        },
+        {
+          "name": "Mughlai Paneer",
+          "price": 9.99,
+          "toast": "item-mughlai-paneer-biryani_5dbad14c-dcde-4f19-835e-d90298f91e6a",
+          "photo": "mughlai-paneer",
+          "at": "50% 72%",
+          "diet": "veg"
+        },
+        {
+          "name": "Bhoga Special Keema",
+          "price": 9.99,
+          "toast": "item-bhoga-spl-keema-biryani_8f1da8d4-4cb8-45d1-b64e-cdf202453fef",
+          "photo": "keema",
+          "diet": "veg"
+        },
+        {
+          "name": "Avakai Veg",
+          "price": 9.99,
+          "toast": "item-avakai-veg-biryani_8dce0d1f-d50a-4745-8bdd-002bd44cf10f",
+          "photo": "avakai-veg",
+          "diet": "veg"
+        },
+        {
+          "name": "Gongura Veg",
+          "price": 9.99,
+          "toast": "item-gongura-veg-biryani_84afb8c9-90e8-4bbe-be88-cf6422510e47",
+          "photo": "gongura-veg",
+          "diet": "veg"
+        },
+        {
+          "name": "Bajji",
+          "price": 9.99,
+          "toast": "item-bajji-biryani_dde59a40-f816-46b2-bf7a-188b0086eb89",
+          "photo": "bajji",
+          "diet": "veg"
+        }
+      ]
+    },
+    {
+      "name": "Sides",
+      "items": [
+        {
+          "name": "Biryani rice",
+          "price": 3.99,
+          "toast": "item-biryani-rice_00fb056f-e436-457a-9283-74a8f58cde38",
+          "photo": "biryani-rice"
+        },
+        {
+          "name": "Curd rice",
+          "price": 4.99,
+          "toast": "item-curd-rice_b4827b1b-7aec-4397-bf64-25a90befef64",
+          "photo": "curd-rice",
+          "diet": "veg"
+        }
+      ]
+    }
+  ]
+}
