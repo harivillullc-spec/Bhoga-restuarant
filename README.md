@@ -33,13 +33,6 @@ After that, every push to `main` updates the live site.
 
 In `menu.json`, each dish has `diet`: `veg`, `nonveg`, or left out if unknown (then it shows only under All). A category with no dishes shows "Coming soon". Each dish's `toast` is the end of its Toast link.
 
-Fonts (Figtree, Young Serif) load from Google Fonts.
+A broadcast slide with an `offer` and a `price` is painted like a shop sign, with the price as a sticker. Remove both to make it a plain slide.
 
-## To settle before launch
-
-- **Photos** are free stock stand-ins, not Bhoga's food (see `photos/SOURCES.md`). Replace them under the same file names.
-- **Launch offer**: the launch date, and whether $9.99 ends that day.
-- **Starters** has no dishes yet.
-- **Bhoga Special Keema** is marked veg because Toast lists it there. Confirm with the kitchen.
-- **Biryani rice**: veg or not is unconfirmed.
-- **Toast ordering** was switched off when last checked. Confirm it is on.
+Fonts (Figtree, Young Serif, Shrikhand) load from Google Fonts.

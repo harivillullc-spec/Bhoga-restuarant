@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Shrikhand&family=Young+Serif&display=swap");
 * { box-sizing: border-box; margin: 0; }
 :root { --ink: #35100e; --soft: #75504b; --red: #b3170f; --gold: #f5b32e; --night: #1d0b0a; --serif: "Young Serif", Georgia, serif; --edge: clamp(20px, 4vw, 64px); --ease: cubic-bezier(.7, 0, .15, 1); --hold: 6.5s; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
@@ -20,10 +20,20 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0s var(--move); } .on .pic img { transform: scale(1.07); transition: transform calc(var(--hold) + 1.5s) linear; }
 .pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--night) 0%, rgba(29, 11, 10, .72) 22%, rgba(29, 11, 10, 0) 58%); } /* harness-allow gradient-src -- neutral scrim over a photo */
 .copy { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 0 var(--edge); max-width: calc(var(--edge) * 2 + 40rem); }
-.copy h2 { font: 400 clamp(2.4rem, 5.1vw, 5.2rem)/1.03 var(--serif); letter-spacing: -.01em; text-wrap: balance; } .copy p { font-size: 19px; margin: 20px 0 30px; max-width: 34ch; text-wrap: balance; }
+.copy h2 { font: 400 clamp(2.4rem, 4.2vw, 3.8rem)/1.06 var(--serif); letter-spacing: -.01em; text-wrap: balance; white-space: pre-line; } .copy p { font-size: 19px; margin: 20px 0 30px; max-width: 34ch; text-wrap: balance; }
 .copy a { background: var(--gold); color: var(--ink); font-weight: 600; padding: 15px 28px; border-radius: 8px; } .copy a:hover { background: #fff; }
 .copy > * { opacity: 0; transform: translateX(48px); transition: opacity 200ms, transform 0s 300ms; }
 .on .copy > * { opacity: 1; transform: none; transition: opacity 500ms calc(var(--move) * .55), transform 700ms calc(var(--move) * .5) cubic-bezier(.2, .8, .2, 1); } .on .copy p { transition-delay: calc(var(--move) * .55 + 90ms); } .on .copy a { transition-delay: calc(var(--move) * .55 + 180ms); }
+/* A painted offer. --u is one design pixel: the lettering scales with the window, whichever side is tighter. */
+.offer { --u: min(100cqw / 1440, (100cqh - 84px) / 510); container-type: size; }
+.offer h2, .offer .any { font-family: Shrikhand, var(--serif); letter-spacing: 0; white-space: nowrap; rotate: -4deg; transform-origin: 0 100%; }
+.offer h2 { font-size: calc(132 * var(--u)); line-height: .86; color: var(--gold); text-shadow: .008em .008em 0 #d6251b, .016em .016em 0 #d6251b, .024em .024em 0 #c01d14, .032em .032em 0 #c01d14, .04em .04em 0 var(--red), .048em .048em 0 var(--red), .056em .056em 0 #8d110b; } /* harness-allow shadow-src -- the painted edge of the sign lettering */
+.offer h2 span { display: block; } .offer h2 span + span { margin-left: .28em; }
+.offer .any { font-size: calc(88 * var(--u)); line-height: 1; color: #fff6e0; max-width: none; margin: calc(34 * var(--u)) 0 0; text-shadow: .012em .012em 0 #1f7a32, .024em .024em 0 #1f7a32, .036em .036em 0 #14612a, .048em .048em 0 #14612a, .06em .06em 0 #0e4a1f; } /* harness-allow shadow-src -- the painted edge of the sign lettering */
+.offer .copy p:not(.any) { margin: calc(30 * var(--u)) 0 calc(26 * var(--u)); max-width: none; }
+.burst { position: absolute; z-index: 1; right: calc(90 * var(--u)); bottom: calc(36 * var(--u)); width: calc(276 * var(--u)); aspect-ratio: 1; display: grid; place-items: center; rotate: 9deg; scale: 0; transition: scale 0s 300ms; }
+.on .burst { scale: 1; transition: scale 450ms calc(var(--move) * .55 + 250ms) cubic-bezier(.2, .8, .2, 1); }
+.burst svg { position: absolute; inset: 0; fill: #c01d14; filter: drop-shadow(0 calc(6 * var(--u)) calc(10 * var(--u)) rgb(0 0 0 / .5)); } .burst b { position: relative; font: 400 calc(68 * var(--u))/1 Shrikhand, var(--serif); color: #ffd257; } /* harness-allow shadow-src -- lifts the price sticker off the photo */
 .rail { display: flex; gap: 28px; align-items: center; padding: 0 var(--edge); } .tabs { flex: 1; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 20px; }
 .tabs button { text-align: left; padding: 16px 0; font-weight: 500; color: var(--soft); } .tabs button:hover, .tabs [aria-current] { color: var(--ink); } .tabs [aria-current] { font-weight: 600; }
 .tabs i { display: block; height: 4px; border-radius: 2px; background: #eee3df; margin-bottom: 10px; overflow: hidden; } .tabs i::before { content: ""; display: block; height: 100%; background: var(--red); transform: scaleX(0); transform-origin: 0 0; }
@@ -55,11 +65,14 @@ table { border-collapse: collapse; width: 100%; font-size: 18px; align-self: sta
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 1000px) {
   .pic::after { background: linear-gradient(90deg, var(--night) 0%, rgba(29, 11, 10, .8) 38%, rgba(29, 11, 10, 0) 78%); } /* harness-allow gradient-src -- neutral scrim over a photo */
+  .offer { --u: min(100cqw / 1000, (100cqh - 84px) / 510); }
   .visit { grid-template-columns: 1fr; } table { margin-top: 28px; } ul { grid-template-columns: 1fr 1fr; } .ph { height: 30vw; } li:first-child .ph { height: 40vw; } #sides li .ph { height: 30vw; } #sides li { grid-column: span 1; } }
 @media (max-width: 620px) {
   .top { padding: 10px var(--edge) 12px; } .top h1 img { width: 118px; } .top nav { gap: 16px; font-size: 16px; } .order { padding: 11px 14px; }
   .window { height: 66svh; } .pic { inset: 0 0 34% 0; } .pic::after { background: linear-gradient(0deg, var(--night) 0%, rgba(29, 11, 10, 0) 45%); } /* harness-allow gradient-src -- neutral scrim over a photo */
-  .copy { justify-content: flex-end; padding-bottom: 26px; } .copy p { font-size: 17px; margin: 12px 0 18px; } .copy h2 { font-size: 2.25rem; }
+  .copy { justify-content: flex-end; padding-bottom: 26px; } .copy p { font-size: 17px; margin: 12px 0 18px; } .copy h2 { font-size: min(2.25rem, 8.4vw); }
+  .offer { --u: min(100cqw / 390, 100cqh / 557); } .offer h2 { font-size: calc(66 * var(--u)); } .offer .any { font-size: calc(47 * var(--u)); margin-top: calc(22 * var(--u)); } .offer .copy p:not(.any) { margin: calc(20 * var(--u)) 0 calc(18 * var(--u)); }
+  .burst { width: calc(138 * var(--u)); right: calc(12 * var(--u)); top: calc(22 * var(--u)); bottom: auto; } .burst b { font-size: calc(34 * var(--u)); }
   .rail { gap: 14px; } .tabs { gap: 8px; } .tabs button { font-size: 14px; line-height: 1.25; align-self: start; } #pause { font-size: 14px; min-width: 42px; }
   html { scroll-padding-top: 128px; } .menu { padding-top: 8px; scroll-margin-top: -128px; } .filters { flex-direction: column; align-items: stretch; gap: 6px; padding: 6px var(--edge) 10px; margin-bottom: 26px; } #cats { gap: 26px; } #cats a { font-size: 1.15rem; } #diet button { flex: 1; justify-content: center; padding: 0 8px; } .cat { margin-bottom: 46px; } ul { gap: 24px 14px; } .ph { height: 34vw; } li:first-child .ph { height: 52vw; } #sides li .ph { height: 34vw; } .n { font-size: 1.15rem; }
   table, tbody { display: block; } table { font-size: 17px; } tr { display: grid; grid-template-columns: 1fr 1fr; padding: 8px 0; } th { grid-column: 1 / -1; } th, td { padding: 1px 0; }

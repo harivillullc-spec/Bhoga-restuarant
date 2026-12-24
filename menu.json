@@ -3,8 +3,10 @@
   "checked": "2026-12-23",
   "broadcast": [
     {
-      "tab": "Launch day",
-      "title": "Launch day offer. Any biryani $9.99.",
+      "tab": "Specials",
+      "title": "Grand Opening",
+      "offer": "Any Biryani",
+      "price": "$9.99",
       "text": "Chicken, paneer, gongura, avakai and more.",
       "link": "Order online",
       "href": "https://order.toasttab.com/online/bhoga-indian-restaurant",

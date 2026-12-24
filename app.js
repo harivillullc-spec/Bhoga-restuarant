@@ -63,9 +63,17 @@ document.querySelectorAll("[data-days]").forEach((r) => r.classList.toggle("toda
    A strip of events behind a window that never changes size. An event plays to the end
    (its tab line fills), then the strip moves on. After the last one it runs back to the start. */
 const cast = $("#cast"), strip = $("#strip"), tabs = $("#tabs"), pause = $("#pause");
+// An event with an `offer` and a `price` is painted like a shop sign, with the price as a sticker on the food.
+const STAR = Array.from({ length: 36 }, (_, i) => { const a = (i * Math.PI) / 18, r = i % 2 ? 82 : 100; return `${(100 + r * Math.sin(a)).toFixed(1)},${(100 - r * Math.cos(a)).toFixed(1)}`; }).join(" ");
+const paint = (b, s, copy) => {
+  const h = el("h2"), price = el("p", null, { className: "burst" });
+  b.title.split(" ").forEach((w, i) => h.append(i ? " " : "", el("span", w)));
+  price.innerHTML = `<svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="${STAR}"/></svg>`; price.append(el("b", b.price));
+  copy.querySelector("h2").replaceWith(h, el("p", b.offer, { className: "any" })); copy.after(price); s.classList.add("offer");
+};
 const events = menu.broadcast.map((b, k) => {
   const s = el("article", null, { className: "event" }), pic = el("div", null, { className: "pic" }), copy = el("div", null, { className: "copy" });
-  pic.append(img(b, true)); copy.append(el("h2", b.title), el("p", b.text), el("a", b.link, { href: b.href })); s.append(pic, copy); strip.append(s);
+  pic.append(img(b, true)); copy.append(el("h2", b.title), el("p", b.text), el("a", b.link, { href: b.href })); s.append(pic, copy); if (b.offer) paint(b, s, copy); strip.append(s);
   const t = el("button", null, { type: "button" }); t.append(el("i"), el("span", b.tab)); tabs.append(t);
   t.onclick = () => go(k);
   t.onpointerenter = (e) => { if (e.pointerType === "mouse") aim = setTimeout(() => go(k), 140); }; // hovering a name browses to it
