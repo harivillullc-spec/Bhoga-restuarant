@@ -12,10 +12,9 @@ Free stock from Pexels and Unsplash, whose licences allow commercial use without
 - veg-dum: https://unsplash.com/photos/YYr8yyr3U34
 - paneer: https://www.pexels.com/photo/9609859/
 - mughlai-paneer: https://unsplash.com/photos/VqEE8NtXn7Y
-- keema: https://www.pexels.com/photo/9609855/
 - avakai-veg: https://unsplash.com/photos/Ta2gPvMoV_0
 - gongura-veg: https://unsplash.com/photos/seJrQGuPJKw
-- bajji: https://www.pexels.com/photo/31150219/
+- bajji: https://pixabay.com/photos/fried-chilli-chutney-snack-10262270/ (Pixabay licence, no credit needed)
 - biryani-rice: https://unsplash.com/photos/8h6wuM3uWwY
 - curd-rice: https://www.pexels.com/photo/29684991/
 - wide-pan: https://www.pexels.com/photo/5410401/

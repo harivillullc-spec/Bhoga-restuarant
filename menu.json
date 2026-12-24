@@ -5,7 +5,8 @@
     {
       "tab": "Specials",
       "title": "Grand Opening",
-      "offer": "Any Biryani",
+      "offer": "Any Regular Chicken\nor Veg Biryani",
+      "was": "$12.99",
       "price": "$9.99",
       "text": "Chicken, paneer, gongura, avakai and more.",
       "link": "Order online",
@@ -25,7 +26,7 @@
     {
       "tab": "Veg",
       "title": "Veg biryanis.",
-      "text": "Paneer, gongura, avakai, bajji and more.",
+      "text": "Paneer, gongura, avakai, mirchi bajji and more.",
       "link": "See veg biryanis",
       "href": "#veg",
       "photo": "wide-paneer",
@@ -124,13 +125,6 @@
           "diet": "veg"
         },
         {
-          "name": "Bhoga Special Keema",
-          "price": 9.99,
-          "toast": "item-bhoga-spl-keema-biryani_8f1da8d4-4cb8-45d1-b64e-cdf202453fef",
-          "photo": "keema",
-          "diet": "veg"
-        },
-        {
           "name": "Avakai Veg",
           "price": 9.99,
           "toast": "item-avakai-veg-biryani_8dce0d1f-d50a-4745-8bdd-002bd44cf10f",
@@ -145,10 +139,11 @@
           "diet": "veg"
         },
         {
-          "name": "Bajji",
+          "name": "Mirchi Bajji",
           "price": 9.99,
           "toast": "item-bajji-biryani_dde59a40-f816-46b2-bf7a-188b0086eb89",
           "photo": "bajji",
+          "at": "50% 29%",
           "diet": "veg"
         }
       ]

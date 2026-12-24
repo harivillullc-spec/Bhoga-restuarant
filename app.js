@@ -68,7 +68,7 @@ const STAR = Array.from({ length: 36 }, (_, i) => { const a = (i * Math.PI) / 18
 const paint = (b, s, copy) => {
   const h = el("h2"), price = el("p", null, { className: "burst" });
   b.title.split(" ").forEach((w, i) => h.append(i ? " " : "", el("span", w)));
-  price.innerHTML = `<svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="${STAR}"/></svg>`; price.append(el("b", b.price));
+  price.innerHTML = `<svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="${STAR}"/></svg>`; if (b.was) price.append(el("s", b.was)); price.append(el("b", b.price));
   copy.querySelector("h2").replaceWith(h, el("p", b.offer, { className: "any" })); copy.after(price); s.classList.add("offer");
 };
 const events = menu.broadcast.map((b, k) => {
