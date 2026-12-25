@@ -31,8 +31,8 @@ After that, every push to `main` updates the live site.
 | `app.js` | Menu, filters and the broadcast window. |
 | `photos/` | Dish photos. |
 
-In `menu.json`, each dish has `diet`: `veg`, `nonveg`, or left out if unknown (then it shows only under All). A category with no dishes shows "Coming soon". Each dish's `toast` is the end of its Toast link.
+In `menu.json`, each dish has `diet`: `veg`, `nonveg`, or left out if unknown (then it shows only under All). A category with no dishes shows "Coming soon". Each dish's `toast` is the end of its Toast link. Without it, the card is not a link (the Bandiwala dishes, until they are on Toast). `was` is the crossed-out price.
 
 A broadcast slide with an `offer` and a `price` is painted like a shop sign, with the price as a sticker. Remove both to make it a plain slide.
 
-Fonts (Figtree, Young Serif, Shrikhand) load from Google Fonts.
+Fonts (Figtree, Young Serif, Shrikhand, Sacramento, Lobster Two) load from Google Fonts.

@@ -26,11 +26,21 @@
     {
       "tab": "Veg",
       "title": "Veg biryanis.",
-      "text": "Paneer, gongura, avakai, mirchi bajji and more.",
+      "text": "Paneer, gongura, avakai and mirchi bajji.",
       "link": "See veg biryanis",
       "href": "#veg",
       "photo": "wide-paneer",
       "at": "50% 48%"
+    },
+    {
+      "tab": "Bandiwala",
+      "title": "Bandiwala",
+      "neon": true,
+      "text": "Chaats, pani puri, puffs and mirchi bajji.",
+      "link": "See Bandiwala menu",
+      "href": "#bandiwala",
+      "photo": "wide-bandiwala",
+      "at": "50% 45%"
     },
     {
       "tab": "Visit",
@@ -52,6 +62,7 @@
       "items": [
         {
           "name": "Chicken Dum",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-chicken-dum-biryani_ceeb264f-2fc3-42ba-a4d6-11129bc9099a",
           "photo": "chicken-dum",
@@ -59,6 +70,7 @@
         },
         {
           "name": "Vijayawada Boneless Chicken",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-vijayawada-boneless-chicken-biryani_96a05fa2-0524-404a-a146-5041dbce746c",
           "photo": "vijayawada-boneless",
@@ -66,30 +78,31 @@
         },
         {
           "name": "Mughlai Chicken",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-mughlai-chicken-biryani_95184b03-9ea3-4970-a941-704d31918442",
           "photo": "mughlai-chicken",
-          "at": "50% 42%",
           "diet": "nonveg"
         },
         {
           "name": "Bhoga Special Fry Piece",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-bhoga-spl-fry-piece-biyani_fd62bc58-c3d4-4e89-90a9-25dd538215f3",
           "photo": "fry-piece",
-          "at": "62% 50%",
           "diet": "nonveg"
         },
         {
           "name": "Avakai Chicken",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-avakai-chicken-biryani_8f93360f-a874-413a-92e7-d10b5a4bbefa",
           "photo": "avakai-chicken",
-          "at": "40% 50%",
           "diet": "nonveg"
         },
         {
           "name": "Gongura Chicken",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-gongura-chicken-biryani_2dcf37a9-eef0-46b5-bc49-dd1a17f93ae6",
           "photo": "gongura-chicken",
@@ -97,20 +110,15 @@
         },
         {
           "name": "Ulavacharu Chicken",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-ulavacharu-chicken-biryani_d61f5763-ddd1-4bbe-9407-83957f2df5ab",
           "photo": "ulavacharu-chicken",
           "diet": "nonveg"
         },
         {
-          "name": "Veg Dum",
-          "price": 9.99,
-          "toast": "item-veg-dum-biryani_32326705-90e0-47f0-89d0-36d76f3146da",
-          "photo": "veg-dum",
-          "diet": "veg"
-        },
-        {
           "name": "Paneer",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-paneer-biryani_ac368d6c-5dbb-4f64-a4d0-c342dd66e643",
           "photo": "paneer",
@@ -118,14 +126,15 @@
         },
         {
           "name": "Mughlai Paneer",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-mughlai-paneer-biryani_5dbad14c-dcde-4f19-835e-d90298f91e6a",
           "photo": "mughlai-paneer",
-          "at": "50% 72%",
           "diet": "veg"
         },
         {
           "name": "Avakai Veg",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-avakai-veg-biryani_8dce0d1f-d50a-4745-8bdd-002bd44cf10f",
           "photo": "avakai-veg",
@@ -133,6 +142,7 @@
         },
         {
           "name": "Gongura Veg",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-gongura-veg-biryani_84afb8c9-90e8-4bbe-be88-cf6422510e47",
           "photo": "gongura-veg",
@@ -140,10 +150,11 @@
         },
         {
           "name": "Mirchi Bajji",
+          "was": 12.99,
           "price": 9.99,
           "toast": "item-bajji-biryani_dde59a40-f816-46b2-bf7a-188b0086eb89",
           "photo": "bajji",
-          "at": "50% 29%",
+          "at": "50% 55%",
           "diet": "veg"
         }
       ]
@@ -163,6 +174,145 @@
           "toast": "item-curd-rice_b4827b1b-7aec-4397-bf64-25a90befef64",
           "photo": "curd-rice",
           "diet": "veg"
+        }
+      ]
+    },
+    {
+      "name": "Bandiwala",
+      "groups": [
+        {
+          "name": "Chaats",
+          "items": [
+            {
+              "name": "Samosa Chaat",
+              "price": 5.99,
+              "photo": "bw-samosa-chaat",
+              "diet": "veg"
+            },
+            {
+              "name": "Papdi Chaat",
+              "price": 5.99,
+              "photo": "bw-papdi-chaat",
+              "diet": "veg"
+            },
+            {
+              "name": "Aloo Tikki Chaat",
+              "price": 5.99,
+              "photo": "bw-aloo-tikki-chaat",
+              "diet": "veg"
+            },
+            {
+              "name": "Dahi Papdi Chaat",
+              "price": 5.99,
+              "photo": "bw-dahi-papdi-chaat",
+              "diet": "veg"
+            }
+          ]
+        },
+        {
+          "name": "Puri Items",
+          "items": [
+            {
+              "name": "Pani Puri",
+              "price": 5.99,
+              "photo": "bw-pani-puri",
+              "diet": "veg"
+            },
+            {
+              "name": "Masala Puri",
+              "price": 5.99,
+              "photo": "bw-masala-puri",
+              "diet": "veg"
+            },
+            {
+              "name": "Sev Puri",
+              "price": 5.99,
+              "photo": "bw-sev-puri",
+              "diet": "veg"
+            },
+            {
+              "name": "Dahi Puri",
+              "price": 5.99,
+              "photo": "bw-dahi-puri",
+              "diet": "veg"
+            }
+          ]
+        },
+        {
+          "name": "Muntha Masala",
+          "items": [
+            {
+              "name": "Bajji Muntha Masala",
+              "price": 7.99,
+              "photo": "bw-bajji-muntha",
+              "diet": "veg"
+            },
+            {
+              "name": "Tomato Muntha Masala",
+              "price": 7.99,
+              "photo": "bw-tomato-muntha",
+              "diet": "veg"
+            },
+            {
+              "name": "Mango Muntha Masala",
+              "price": 7.99,
+              "photo": "bw-mango-muntha",
+              "at": "85% 50%",
+              "diet": "veg"
+            }
+          ]
+        },
+        {
+          "name": "Puffs",
+          "items": [
+            {
+              "name": "Veg Puff",
+              "price": 2.49,
+              "photo": "bw-veg-puff",
+              "diet": "veg"
+            },
+            {
+              "name": "Paneer Puff",
+              "price": 2.99,
+              "photo": "bw-paneer-puff",
+              "diet": "veg"
+            },
+            {
+              "name": "Egg Puff",
+              "price": 2.99,
+              "photo": "bw-egg-puff",
+              "diet": "nonveg"
+            },
+            {
+              "name": "Chicken Puff",
+              "price": 2.99,
+              "photo": "bw-chicken-puff",
+              "diet": "nonveg"
+            }
+          ]
+        },
+        {
+          "name": "Mirchi Bajji & Onion Samosa",
+          "items": [
+            {
+              "name": "Onion Mirchi Bajji",
+              "price": 1.99,
+              "photo": "bw-onion-mirchi-bajji",
+              "diet": "veg"
+            },
+            {
+              "name": "Plain Mirchi Bajji",
+              "price": 1.5,
+              "photo": "bw-plain-mirchi-bajji",
+              "diet": "veg"
+            },
+            {
+              "name": "Onion Samosa",
+              "price": 4.99,
+              "photo": "bw-onion-samosa",
+              "diet": "veg"
+            }
+          ]
         }
       ]
     }

@@ -10,22 +10,25 @@ const menu = await fetch("menu.json").then((r) => r.json());
    Categories jump down the page; All / Veg / Non-veg hides dishes. A dish with no `diet` shows only under All. */
 const DIETS = { nonveg: "Non-veg", veg: "Veg" };
 const card = (i, priced) => {
-  const li = el("li"), a = el("a", null, { href: `${menu.source}/${i.toast}` }), f = el("span", null, { className: "ph" });
+  const li = el("li"), a = i.toast ? el("a", null, { href: `${menu.source}/${i.toast}` }) : el("div"), f = el("span", null, { className: "ph" });
   li.dataset.diet = i.diet ?? "";
   f.append(img(i)); a.append(f, el("span", i.name, { className: "n" }));
-  if (priced) a.append(el("b", money(i.price)));
+  if (i.was) { const p = el("span", null, { className: "cut" }); p.append(el("span", "Was ", { className: "sr" }), el("s", money(i.was)), el("span", " now ", { className: "sr" }), el("b", money(i.price))); a.append(p); }
+  else if (priced) a.append(el("b", money(i.price)));
   li.append(a); return li;
 };
 const grid = (items, priced) => { const ul = el("ul"); ul.append(...items.map((i) => card(i, priced))); return ul; };
 const mark = (d) => el("i", null, { className: `mark ${d}` });
-const sections = menu.categories.map(({ name, items }) => {
-  const s = el("section", null, { id: name.toLowerCase(), className: "cat" }), h = el("h2", name);
-  const same = items.length > 2 && items.every((i) => i.price === items[0].price);
+// A category with `groups` is Bandiwala's stall: its own dark panel, neon name and sub-headings.
+const sections = menu.categories.map(({ name, groups, items = groups.flatMap((g) => g.items) }) => {
+  const s = el("section", null, { id: name.toLowerCase(), className: groups ? "cat stall" : "cat" }), h = el("h2", name, { className: groups ? "neon" : "" });
+  const same = items.length > 2 && items.every((i) => i.price === items[0].price && !i.was);
   const note = !items.length ? "Coming soon" : same ? `${money(items[0].price)} each` : "";
   if (note) h.append("  ", el("span", note));
   s.append(h);
   const split = Object.keys(DIETS).map((d) => [d, items.filter((i) => i.diet === d)]);
-  if (split.every(([, of]) => of.length)) for (const [d, of] of split) { const g = el("div", null, { className: "group" }), h3 = el("h3"); g.dataset.diet = d; h3.append(mark(d), DIETS[d]); g.append(h3, grid(of, !same)); s.append(g); }
+  if (groups) for (const of of groups) { const g = el("div", null, { className: "group" }); g.append(el("h3", of.name), grid(of.items, true)); s.append(g); }
+  else if (split.every(([, of]) => of.length)) for (const [d, of] of split) { const g = el("div", null, { className: "group" }), h3 = el("h3"); g.dataset.diet = d; h3.append(mark(d), DIETS[d]); g.append(h3, grid(of, !same)); s.append(g); }
   else if (items.length) s.append(grid(items, !same));
   const a = el("a", name, { href: `#${s.id}` }); $("#cats").append(a);
   return { s, a, items };
@@ -73,7 +76,7 @@ const paint = (b, s, copy) => {
 };
 const events = menu.broadcast.map((b, k) => {
   const s = el("article", null, { className: "event" }), pic = el("div", null, { className: "pic" }), copy = el("div", null, { className: "copy" });
-  pic.append(img(b, true)); copy.append(el("h2", b.title), el("p", b.text), el("a", b.link, { href: b.href })); s.append(pic, copy); if (b.offer) paint(b, s, copy); strip.append(s);
+  pic.append(img(b, true)); copy.append(el("h2", b.title, { className: b.neon ? "neon" : "" }), el("p", b.text), el("a", b.link, { href: b.href })); s.append(pic, copy); if (b.offer) paint(b, s, copy); strip.append(s);
   const t = el("button", null, { type: "button" }); t.append(el("i"), el("span", b.tab)); tabs.append(t);
   t.onclick = () => go(k);
   t.onpointerenter = (e) => { if (e.pointerType === "mouse") aim = setTimeout(() => go(k), 140); }; // hovering a name browses to it
