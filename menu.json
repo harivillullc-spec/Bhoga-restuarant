@@ -1,6 +1,6 @@
 {
   "source": "https://order.toasttab.com/online/bhoga-indian-restaurant",
-  "checked": "2026-12-23",
+  "checked": "2026-12-25",
   "broadcast": [
     {
       "tab": "Specials",
@@ -15,6 +15,17 @@
       "at": "50% 45%"
     },
     {
+      "tab": "Appetizers",
+      "title": "Grand Opening",
+      "offer": "Any Regular Chicken\nor Veg Appetizer",
+      "price": "$8.99",
+      "text": "Chicken 65, gobi manchurian, cut mirchi and more.",
+      "link": "Order online",
+      "href": "https://order.toasttab.com/online/bhoga-indian-restaurant",
+      "photo": "wide-appetizers",
+      "at": "50% 40%"
+    },
+    {
       "tab": "Andhra",
       "title": "Andhra biryanis.",
       "text": "Made with gongura, avakai or ulavacharu.",
@@ -26,7 +37,7 @@
     {
       "tab": "Veg",
       "title": "Veg biryanis.",
-      "text": "Paneer, gongura and avakai.",
+      "text": "Paneer, jackfruit, bajji and more.",
       "link": "See veg biryanis",
       "href": "#veg",
       "photo": "wide-paneer",
@@ -54,10 +65,6 @@
   ],
   "categories": [
     {
-      "name": "Starters",
-      "items": []
-    },
-    {
       "name": "Biryanis",
       "items": [
         {
@@ -66,6 +73,30 @@
           "price": 9.99,
           "toast": "item-chicken-dum-biryani_ceeb264f-2fc3-42ba-a4d6-11129bc9099a",
           "photo": "chicken-dum",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Avakai Chicken",
+          "was": 12.99,
+          "price": 9.99,
+          "toast": "item-avakai-chicken-biryani_8f93360f-a874-413a-92e7-d10b5a4bbefa",
+          "photo": "avakai-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Ulavacharu Chicken",
+          "was": 12.99,
+          "price": 9.99,
+          "toast": "item-ulavacharu-chicken-biryani_d61f5763-ddd1-4bbe-9407-83957f2df5ab",
+          "photo": "ulavacharu-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Gongura Chicken",
+          "was": 12.99,
+          "price": 9.99,
+          "toast": "item-gongura-chicken-biryani_2dcf37a9-eef0-46b5-bc49-dd1a17f93ae6",
+          "photo": "gongura-chicken",
           "diet": "nonveg"
         },
         {
@@ -85,35 +116,11 @@
           "diet": "nonveg"
         },
         {
-          "name": "Bhoga Special Fry Piece",
+          "name": "Egg",
           "was": 12.99,
           "price": 9.99,
-          "toast": "item-bhoga-spl-fry-piece-biyani_fd62bc58-c3d4-4e89-90a9-25dd538215f3",
-          "photo": "fry-piece",
-          "diet": "nonveg"
-        },
-        {
-          "name": "Avakai Chicken",
-          "was": 12.99,
-          "price": 9.99,
-          "toast": "item-avakai-chicken-biryani_8f93360f-a874-413a-92e7-d10b5a4bbefa",
-          "photo": "avakai-chicken",
-          "diet": "nonveg"
-        },
-        {
-          "name": "Gongura Chicken",
-          "was": 12.99,
-          "price": 9.99,
-          "toast": "item-gongura-chicken-biryani_2dcf37a9-eef0-46b5-bc49-dd1a17f93ae6",
-          "photo": "gongura-chicken",
-          "diet": "nonveg"
-        },
-        {
-          "name": "Ulavacharu Chicken",
-          "was": 12.99,
-          "price": 9.99,
-          "toast": "item-ulavacharu-chicken-biryani_d61f5763-ddd1-4bbe-9407-83957f2df5ab",
-          "photo": "ulavacharu-chicken",
+          "toast": "item-egg-biryani_d520fffd-a54a-4cf0-a562-425cf9268c5b",
+          "photo": "egg",
           "diet": "nonveg"
         },
         {
@@ -125,6 +132,14 @@
           "diet": "veg"
         },
         {
+          "name": "Ulavacharu Paneer",
+          "was": 12.99,
+          "price": 9.99,
+          "toast": "item-ulavacharu-paneer-biryani_32326705-90e0-47f0-89d0-36d76f3146da",
+          "photo": "ulavacharu-paneer",
+          "diet": "veg"
+        },
+        {
           "name": "Mughlai Paneer",
           "was": 12.99,
           "price": 9.99,
@@ -133,19 +148,66 @@
           "diet": "veg"
         },
         {
-          "name": "Avakai Veg",
+          "name": "Bajji",
           "was": 12.99,
           "price": 9.99,
-          "toast": "item-avakai-veg-biryani_8dce0d1f-d50a-4745-8bdd-002bd44cf10f",
-          "photo": "avakai-veg",
+          "toast": "item-bajji-biryani_dde59a40-f816-46b2-bf7a-188b0086eb89",
+          "photo": "bajji",
           "diet": "veg"
         },
         {
-          "name": "Gongura Veg",
+          "name": "Jackfruit",
           "was": 12.99,
           "price": 9.99,
-          "toast": "item-gongura-veg-biryani_84afb8c9-90e8-4bbe-be88-cf6422510e47",
-          "photo": "gongura-veg",
+          "toast": "item-jackfruit-biryani_8f1da8d4-4cb8-45d1-b64e-cdf202453fef",
+          "photo": "jackfruit",
+          "diet": "veg"
+        }
+      ]
+    },
+    {
+      "name": "Appetizers",
+      "items": [
+        {
+          "name": "Chicken 65",
+          "price": 8.99,
+          "toast": "item-chicken-65_b7d623fd-7b55-4e47-b4dd-019e090330db",
+          "photo": "chicken-65",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Chilli Chicken",
+          "price": 8.99,
+          "toast": "item-chilli-chicken_ecbe567a-a6ec-49c3-9fcb-c907922796be",
+          "photo": "chilli-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Karvepaku Chicken",
+          "price": 8.99,
+          "toast": "item-karvepaku-chicken_2748294c-a6a3-4f91-920c-af82e85450d3",
+          "photo": "karvepaku-chicken",
+          "diet": "nonveg"
+        },
+        {
+          "name": "Gobi 65",
+          "price": 8.99,
+          "toast": "item-gobi-65_c157f986-dca3-423e-8188-6a2474d276b0",
+          "photo": "gobi-65",
+          "diet": "veg"
+        },
+        {
+          "name": "Gobi Manchurian",
+          "price": 8.99,
+          "toast": "item-gobi-manchurian_c3bbd45b-6222-4a64-9c8e-bfbba0ca04f2",
+          "photo": "gobi-manchurian",
+          "diet": "veg"
+        },
+        {
+          "name": "Cut Mirchi",
+          "price": 8.99,
+          "toast": "item-cut-mirchi_0f258945-3124-4f78-ae94-424288bc5caf",
+          "photo": "cut-mirchi",
           "diet": "veg"
         }
       ]
@@ -288,8 +350,8 @@
             {
               "name": "Onion Mirchi Bajji",
               "price": 1.99,
+              "unit": "per piece",
               "photo": "bw-onion-mirchi-bajji",
-              "at": "50% 40%",
               "diet": "veg"
             },
             {
@@ -297,7 +359,7 @@
               "price": 1.49,
               "unit": "per piece",
               "photo": "bw-plain-mirchi-bajji",
-              "at": "50% 30%",
+              "at": "50% 45%",
               "diet": "veg"
             },
             {
