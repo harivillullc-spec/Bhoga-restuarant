@@ -14,7 +14,7 @@ const card = (i, priced) => {
   li.dataset.diet = i.diet ?? "";
   f.append(img(i)); a.append(f, el("span", i.name, { className: "n" }));
   if (i.was) { const p = el("span", null, { className: "cut" }); p.append(el("span", "Was ", { className: "sr" }), el("s", money(i.was)), el("span", " now ", { className: "sr" }), el("b", money(i.price))); a.append(p); }
-  else if (priced) a.append(el("b", money(i.price)));
+  else if (priced) a.append(el("b", i.unit ? `${money(i.price)} ${i.unit}` : money(i.price), { className: i.unit ? "unit" : "" }));
   li.append(a); return li;
 };
 const grid = (items, priced) => { const ul = el("ul"); ul.append(...items.map((i) => card(i, priced))); return ul; };

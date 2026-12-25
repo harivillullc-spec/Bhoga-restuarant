@@ -56,8 +56,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px 22px; } li:first-child, li:last-child:nth-child(even) { grid-column: span 2; }
 li > * { display: grid; grid-template-columns: 1fr auto; align-items: baseline; } .ph { grid-column: 1 / -1; height: clamp(170px, 18vw, 300px); overflow: hidden; border-radius: 10px; background: #f3ebe8; } .ph img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 500ms cubic-bezier(.2, .8, .2, 1); }
 .n { font: 400 1.35rem/1.25 var(--serif); margin-top: 12px; } li b { font-weight: 600; color: var(--red); } .cut { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 10px; margin-top: 4px; position: relative; } .cut s { color: var(--soft); text-decoration-line: line-through; text-decoration-color: var(--red); text-decoration-thickness: 2px; } .cut b { font-size: 1.3rem; line-height: 1.2; } li a:hover .n { color: var(--red); } li a:hover img { transform: scale(1.04); }
-/* Biryani photos keep their own 4:3 shape, so the whole bowl shows at every width: six in rows of three, seven as three then four */
-#biryanis ul { grid-template-columns: repeat(12, 1fr); } #biryanis li { grid-column: span 4; } #biryanis li:first-child:nth-last-child(7) ~ li:nth-child(n + 4) { grid-column: span 3; } #biryanis li:first-child:nth-last-child(5), #biryanis li:first-child:nth-last-child(5) + li { grid-column: span 6; } #biryanis .ph { height: auto !important; aspect-ratio: 4 / 3; }
+/* Biryani photos keep their own 4:3 shape, so the whole bowl shows at every width: seven as three then four, four in one row */
+#biryanis ul { grid-template-columns: repeat(12, 1fr); } #biryanis li { grid-column: span 4; } #biryanis li:first-child:nth-last-child(7) ~ li:nth-child(n + 4) { grid-column: span 3; } #biryanis li:first-child:nth-last-child(4), #biryanis li:first-child:nth-last-child(4) ~ li { grid-column: span 3; } #biryanis .ph { height: auto !important; aspect-ratio: 4 / 3; }
 #sides li { grid-column: span 2; } .note { color: var(--soft); }
 
 /* Bandiwala: the stall's poster. Awning, neon name, dark board. */
@@ -73,6 +73,7 @@ li > * { display: grid; grid-template-columns: 1fr auto; align-items: baseline; 
 
 /* Visit */
 .visit { background: var(--gold); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(40px, 6vw, 110px); padding: 64px var(--edge) 72px; }
+.credit { grid-column: 1 / -1; margin-top: 44px; font-size: .85rem; } .credit a { text-decoration: underline; }
 .visit h2 { font: 400 clamp(2.1rem, 3.3vw, 3.3rem)/1.1 var(--serif); color: var(--ink); grid-column: 1 / -1; margin-bottom: 24px; }
 address { font-style: normal; font-size: 18px; line-height: 1.75; } address a { text-decoration: underline; text-underline-offset: 4px; display: inline-block; padding: 4px 0; } address a:hover { color: #7a0d08; }
 table { border-collapse: collapse; width: 100%; font-size: 18px; align-self: start; } th { font-weight: 400; text-align: left; } th, td { padding: 6px 20px 6px 0; vertical-align: top; } .today > * { font-weight: 600; }
@@ -82,7 +83,7 @@ table { border-collapse: collapse; width: 100%; font-size: 18px; align-self: sta
   .pic::after { background: linear-gradient(90deg, var(--night) 0%, rgba(29, 11, 10, .8) 38%, rgba(29, 11, 10, 0) 78%); } /* harness-allow gradient-src -- neutral scrim over a photo */
   .offer { --u: min(100cqw / 1000, (100cqh - 84px) / 510); }
   .visit { grid-template-columns: 1fr; } table { margin-top: 28px; } ul { grid-template-columns: 1fr 1fr; } .ph { height: 30vw; } li:first-child .ph { height: 40vw; } #sides li .ph { height: 30vw; } #sides li { grid-column: span 1; }
-  #biryanis li, #biryanis li:first-child:nth-last-child(7) ~ li:nth-child(n + 4) { grid-column: span 6; } #biryanis li:first-child:nth-last-child(7), #biryanis li:first-child:nth-last-child(5) { grid-column: 1 / -1; }
+  #biryanis li, #biryanis li:first-child:nth-last-child(7) ~ li:nth-child(n + 4), #biryanis li:first-child:nth-last-child(4), #biryanis li:first-child:nth-last-child(4) ~ li { grid-column: span 6; } #biryanis li:first-child:nth-last-child(7) { grid-column: 1 / -1; }
   #cats { gap: 22px; } #cats a { font-size: 1.2rem; } #diet button { white-space: nowrap; } .stall li:nth-child(n) { grid-column: span 6; } .stall li:nth-child(n) .ph { height: auto; } }
 @media (max-width: 620px) {
   .top { padding: 10px var(--edge) 12px; } .top h1 img { width: 118px; } .top nav { gap: 16px; font-size: 16px; } .order { padding: 11px 14px; }
@@ -92,7 +93,7 @@ table { border-collapse: collapse; width: 100%; font-size: 18px; align-self: sta
   .burst { width: calc(150 * var(--u)); right: calc(8 * var(--u)); top: calc(10 * var(--u)); bottom: auto; } .burst s { font-size: calc(25 * var(--u)); } .burst b { font-size: calc(38 * var(--u)); top: calc(8 * var(--u)); }
   .rail { gap: 14px; } .tabs { gap: 8px; } .tabs button { font-size: 14px; line-height: 1.25; align-self: start; } #pause { font-size: 14px; min-width: 42px; }
   html { scroll-padding-top: 128px; } .menu { padding-top: 8px; scroll-margin-top: -128px; } .filters { flex-direction: column; align-items: stretch; gap: 6px; padding: 6px var(--edge) 10px; margin-bottom: 26px; } #cats { justify-content: space-between; gap: 12px; } #cats a { font-size: min(1.08rem, 4.5vw); } #diet button { flex: 1; justify-content: center; padding: 0 8px; } .cat { margin-bottom: 46px; } ul { gap: 24px 14px; } .ph { height: 34vw; } li:first-child .ph { height: 52vw; } #sides li .ph { height: 34vw; } .n { font-size: 1.15rem; }
-  .neon.neon { font-size: min(5.6rem, 23vw); } .stall { padding: 72px var(--edge) 52px; } .stall .neon { margin-bottom: 40px; } .stall ul:has(li:nth-child(3):last-child) li { grid-column: span 6; } .stall ul:has(li:nth-child(3):last-child) li:first-child { grid-column: 1 / -1; } .stall ul:has(li:nth-child(3):last-child) li:not(:first-child) .ph { aspect-ratio: 5 / 4; } .stall li:nth-child(n) .ph { height: auto; } .stall .n, .stall li b { font-size: 1.05rem; } .copy .neon + p { margin-top: 34px; } .tabs { grid-auto-columns: auto; }
+  .neon.neon { font-size: min(5.6rem, 23vw); } .stall { padding: 72px var(--edge) 52px; } .stall .neon { margin-bottom: 40px; } .stall ul:has(li:nth-child(3):last-child) li { grid-column: span 6; } .stall ul:has(li:nth-child(3):last-child) li:first-child { grid-column: 1 / -1; } .stall ul:has(li:nth-child(3):last-child) li:not(:first-child) .ph { aspect-ratio: 5 / 4; } .stall li:nth-child(n) .ph { height: auto; } .stall .n, .stall li b { font-size: 1.05rem; } .copy .neon + p { margin-top: 34px; } .tabs { grid-auto-columns: auto; } .unit { grid-column: 1 / -1; }
   table, tbody { display: block; } table { font-size: 17px; } tr { display: grid; grid-template-columns: 1fr 1fr; padding: 8px 0; } th { grid-column: 1 / -1; } th, td { padding: 1px 0; }
 }
 @media (max-width: 360px) { .rail { gap: 10px; } .tabs { gap: 6px; } .tabs button, #pause { font-size: 13px; } }

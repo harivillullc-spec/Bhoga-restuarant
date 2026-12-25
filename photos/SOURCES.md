@@ -1,6 +1,6 @@
 # Stand-in photos
 
-Free stock from Pexels and Unsplash, whose licences allow commercial use without credit. None show Bhoga's own food. Replace each with a real photo under the same file name.
+Free stock from Pexels and Unsplash, whose licences allow commercial use without credit. Three Bandiwala photos are from Wikimedia Commons under CC BY-SA 4.0 and must stay credited on the page. None show Bhoga's own food. Replace each with a real photo under the same file name.
 
 Biryanis: whole stock photos with the restaurant's own steel handi drawn in and steam added (how: `C-21-heat/README.md`).
 
@@ -15,7 +15,6 @@ Biryanis: whole stock photos with the restaurant's own steel handi drawn in and 
 - mughlai-paneer, wide-paneer: https://www.pexels.com/photo/9609859/
 - avakai-veg: food https://www.pexels.com/photo/33430560/ on the table of https://www.pexels.com/photo/9609856/
 - gongura-veg: food https://unsplash.com/photos/seJrQGuPJKw on the table of https://www.pexels.com/photo/9609859/
-- bajji: https://pixabay.com/photos/fried-chilli-chutney-snack-10262270/ (Pixabay licence, no credit needed)
 
 Others:
 
@@ -27,8 +26,8 @@ Others:
 Bandiwala (same terms; Pixabay licence also needs no credit):
 
 - bw-samosa-chaat: https://images.unsplash.com/photo-1610192244261-3f33de3f55e4
-- bw-papdi-chaat: https://www.pexels.com/photo/34270742/
-- bw-aloo-tikki-chaat: https://pixabay.com/ id 10478945 (tikkis without the chaat topping)
+- bw-papdi-chaat: https://commons.wikimedia.org/wiki/File:Papdi_Chat_By_Fatima.jpg (Fatimahope, CC BY-SA 4.0, cropped and slightly brightened; credited on the page)
+- bw-aloo-tikki-chaat: https://commons.wikimedia.org/wiki/File:Produce_in_Borough_Market_2019_(Aloo_Tikki_Chaat).jpg (MOs810, CC BY-SA 4.0, cropped; credited on the page)
 - bw-dahi-papdi-chaat: https://images.unsplash.com/photo-1788602563638-840d0d1d3ad2
 - bw-pani-puri: https://images.unsplash.com/photo-1708782340380-a1615fb5b250
 - bw-masala-puri: https://images.unsplash.com/photo-1788621138170-6854f17c9e2e
@@ -41,6 +40,7 @@ Bandiwala (same terms; Pixabay licence also needs no credit):
 - bw-paneer-puff: https://www.pexels.com/photo/17104937/
 - bw-egg-puff: https://images.unsplash.com/photo-1756137948749-84e73141137b
 - bw-chicken-puff: https://www.pexels.com/photo/37800262/
-- bw-onion-mirchi-bajji, bw-plain-mirchi-bajji: two crops of https://pixabay.com/photos/fried-chilli-chutney-snack-10262270/
+- bw-onion-mirchi-bajji: https://commons.wikimedia.org/wiki/File:MirchiBajji.jpg (SireeshaADN, CC BY-SA 4.0, cropped; credited on the page)
+- bw-plain-mirchi-bajji: https://pixabay.com/photos/fried-chilli-chutney-snack-10262270/
 - bw-onion-samosa: https://www.pexels.com/photo/36170557/
 - wide-bandiwala: https://www.pexels.com/photo/40000375/

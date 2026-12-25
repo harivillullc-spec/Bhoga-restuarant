@@ -26,7 +26,7 @@
     {
       "tab": "Veg",
       "title": "Veg biryanis.",
-      "text": "Paneer, gongura, avakai and mirchi bajji.",
+      "text": "Paneer, gongura and avakai.",
       "link": "See veg biryanis",
       "href": "#veg",
       "photo": "wide-paneer",
@@ -146,15 +146,6 @@
           "price": 9.99,
           "toast": "item-gongura-veg-biryani_84afb8c9-90e8-4bbe-be88-cf6422510e47",
           "photo": "gongura-veg",
-          "diet": "veg"
-        },
-        {
-          "name": "Mirchi Bajji",
-          "was": 12.99,
-          "price": 9.99,
-          "toast": "item-bajji-biryani_dde59a40-f816-46b2-bf7a-188b0086eb89",
-          "photo": "bajji",
-          "at": "50% 55%",
           "diet": "veg"
         }
       ]
@@ -298,12 +289,15 @@
               "name": "Onion Mirchi Bajji",
               "price": 1.99,
               "photo": "bw-onion-mirchi-bajji",
+              "at": "50% 40%",
               "diet": "veg"
             },
             {
               "name": "Plain Mirchi Bajji",
-              "price": 1.5,
+              "price": 1.49,
+              "unit": "per piece",
               "photo": "bw-plain-mirchi-bajji",
+              "at": "50% 30%",
               "diet": "veg"
             },
             {
