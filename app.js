@@ -56,6 +56,8 @@ const spy = () => {
 };
 addEventListener("scroll", spy, { passive: true });
 filter("");
+// A link such as /#visit: the browser jumped before the menu was built, so go there again
+document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
 
 /* ---------- Hours ---------- */
 const now = status(new Date());

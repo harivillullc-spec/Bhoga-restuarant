@@ -1,6 +1,6 @@
 # Bhoga website
 
-One-page site in plain HTML, CSS and JavaScript. No build step and nothing to install. Ordering links go to Toast; there is no backend.
+Home page plus Privacy and Terms pages, in plain HTML, CSS and JavaScript. No build step and nothing to install. Ordering links go to Toast; there is no backend.
 
 ## Run it
 
@@ -26,7 +26,8 @@ After that, every push to `main` updates the live site.
 |---|---|
 | `menu.json` | Broadcast slides, categories, dishes, prices, veg / non-veg. Most edits happen here. |
 | `hours.js` | Opening hours for the "Open now" line. The hours table is in `index.html`; change both. |
-| `index.html` | Page structure, address, phone, hours table. |
+| `index.html` | Page structure, social links, address, phone, hours table, footer. |
+| `privacy.html`, `terms.html` | Privacy Policy and Terms of Service. The footer is repeated on all three pages; change it in each. |
 | `style.css` | Colours, type and layout. |
 | `app.js` | Menu, filters and the broadcast window. |
 | `photos/` | Dish photos. |
